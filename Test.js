@@ -2,4 +2,8 @@
 int a = 10;
 int b = 20;
 
-return a+b;
+return sumn(a, b);
+
+public static int sum(int a, intb){
+  return a+b;
+}
